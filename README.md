@@ -37,13 +37,16 @@ Launching via Windows PowerShell:
         
     6. Deploy the backend and required resources to the local MiniStack environment with command:
         .\bin\npm run deploy
+
+    7. Sync the chargers manually with command:
+        .\bin\npm run invoke syncChargers
         
-    7. Upload frontend files to the S3 bucket and generate the URL for the project with command:
+    8. Upload frontend files to the S3 bucket and generate the URL for the project with command:
         .\bin\npm run upload
         
-    8. Copy the generated URL and paste it in the browser to open the application
+    9. Copy the generated URL and paste it in the browser to open the application
     
-    9. When you are done, close the application and stop Docker containers with command:
+    10. When you are done, close the application and stop Docker containers with command:
         docker compose down
 
 
