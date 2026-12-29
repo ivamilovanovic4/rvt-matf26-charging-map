@@ -7,6 +7,8 @@ Project uses data from the [Open Charge Map](https://openchargemap.org/).
 
 Project uses [MiniStack](https://github.com/ministackorg/ministack) which emulates AWS services.
 
+You can use StackDeck web console to see what you deployed to MiniStack via http://localhost:4577.
+
 
 Before launching the project:
 
